@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manu - Meu Amor</title>
+    <link rel="stylesheet" href="in.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    
+    <header>
+        <h1>Para meu amor e meu tudo <span class="heart-beat">❤</span></h1>
+        
+        <div class="music-player-container">
+            <div class="music-player">
+                <div class="song-info">
+                    <img src="https://i.scdn.co/image/ab67616d0000b2739e7dad80eb4bb664ff9e6fc8" alt="Capa do álbum" class="album-cover" id="album-cover">
+                    <div class="song-details">
+                        <div class="song-title" id="song-title">Velha Infância</div>
+                        <div class="song-artist" id="song-artist">Tribalistas</div>
+                    </div>
+                </div>
+                <audio id="audio-player"></audio>
+                <div class="player-controls">
+                    <button class="control-btn" id="prev-btn"><i class="fas fa-step-backward"></i></button>
+                    <button class="control-btn" id="play-btn"><i class="fas fa-play"></i></button>
+                    <button class="control-btn" id="next-btn"><i class="fas fa-step-forward"></i></button>
+                    <button class="control-btn" id="playlist-btn"><i class="fas fa-list"></i></button>
+                </div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress-bar"></div>
+                    <div class="time-info">
+                        <span id="current-time">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+                </div>
+                <div class="volume-control">
+                    <i class="fas fa-volume-up"></i>
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.7">
+                </div>
+            </div>
+            
+            <div class="playlist" id="playlist">
+                <div class="playlist-header">
+                    <h3>Nossa Playlist</h3>
+                    <button class="close-playlist" id="close-playlist"><i class="fas fa-times"></i></button>
+                </div>
+                <ul class="song-list" id="song-list">
+                    <!-- As músicas serão adicionadas via JavaScript -->
+                </ul>
+            </div>
+        </div>
+        
+        <div class="counter-container">
+            <div class="counter">
+                <div class="time-unit">
+                    <div class="time-value" id="years">0</div>
+                    <div class="time-label">anos</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="months">0</div>
+                    <div class="time-label">meses</div>
+                </div>
+                <div class="time-unit">
+                    <div class="time-value" id="days">0</div>
+                    <div class="time-label">dias</div>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <nav>
+        <a href="#" class="nav-link active" data-tab="home">Home</a>
+        <a href="#" class="nav-link" data-tab="gallery">Fotos</a>
+        <a href="#" class="nav-link" data-tab="letter">Carta</a>
+    </nav>
+    
+    <div class="content">
+        <div class="tab-content active" id="home">
+            <div class="home-content">
+                <p>Este site foi criado para demostrar meu amor por voce Emanuelly Lorenz</p>
+                <p>E tambem para ver e relembrar nossos momentos e nosso amor</p>
+                <div class="signature">com todo meu coração</div>
+            </div>
+        </div>
+        
+        <div class="tab-content" id="gallery">
+            <h2>Nossos Momentos</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="nos.jpeg" alt="Nós dois">
+                </div>
+                <div class="gallery-item">
+                    <img src="nos 2.jpeg" alt="Nós dois">
+                </div>
+                <div class="gallery-item">
+                    <img src="nos 3.jpeg" alt="Nós dois">
+                </div>
+                <div class="gallery-item">
+                    <img src="nso 4.jpeg" alt="Nós dois">
+                </div>
+            </div>
+        </div>
+        
+        <div class="tab-content" id="letter">
+            <div class="love-letter">
+                <h2>Meu amorzinho</h2>
+                <p>Emanuelly Lorenz, voce realmente foi minha melhor escolha dentre todas, voce que ilumina meus dias mais tristes, voce que com seu abraço me faz sentir uma criança novamente.</p>
+                <p>Seu sorriso que deixa tudo mais leve e agradavel, seu cheiro que é maravilhoso e vicante, seu jeito de criancinha que é muito legal e fofo e que me faz cuidar e protejer voce mesmo que as vezes eu não consiga</p>
+                <p>Eu realmente sou mais feliz depois que voce entrou na minha vida, e eu te agradeço por isso, um sincero muito obrigado de fundo do meu coração</p>
+                <p>Obrigado por ser minha mema fita, minha gang bro, minha parceira em tudo, por me motivar em tudo, minha melhor amiga e ser o <span class="signature">amor da minha vida.</span></p>
+                <p class="signature">EU TE AMO</p>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>Feito com ❤ especialmente para você</p>
+        <p>© <span id="year"></span> - Nosso Amor</p>
+    </footer>
+
+    <div class="playlist-overlay" id="playlist-overlay"></div>
+
+    <script src="in.js"></script>
+</body>
+</html>
